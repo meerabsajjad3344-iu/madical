@@ -116,7 +116,7 @@ appointmentForm.addEventListener(
         // Success
 
         formMessage.textContent =
-            `✓ Thank you ${name}! Your appointment request has been received.`;
+            `✓ Thank you ${name}! This is a demo, so no appointment was sent.`;
 
         formMessage.style.color =
             "#198754";
